@@ -14,7 +14,3 @@ def selection_sort(arr):
         swap(arr,max,len(arr)-i-1)
       #why len(arr)-i-1 because in python loops run till 4 if the size in range is 4 , but for arr its the index and start from 0 and they are the absolute position so the len fucntion which give about the toal leng
     return arr
-        
-         
-
-            
